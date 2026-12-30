@@ -1,0 +1,23 @@
+Sample product images: DummyJSON public demo catalog, https://dummyjson.com/docs/products, https://github.com/Ovi/DummyJSON. Product names and images correspond to the sample entries; prices and stock are fictional.
+iPhone 13 Pro: https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp
+Samsung Galaxy S10: https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp
+Oppo A57: https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp
+Oppo F19 Pro Plus: https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp
+Realme C35: https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp
+Vivo S1: https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp
+Apple MacBook Pro 14 Inch Space Grey: https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp
+Asus Zenbook Pro Dual Screen Laptop: https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp
+Huawei Matebook X Pro: https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp
+Lenovo Yoga 920: https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp
+New DELL XPS 13 9300 Laptop: https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp
+Apple Airpods: https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp
+Apple AirPods Max Silver: https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp
+Apple HomePod Mini Cosmic Grey: https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp
+Apple iPhone Charger: https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp
+Apple MagSafe Battery Pack: https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp
+Apple Watch Series 4 Gold: https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp
+Beats Flex Wireless Earphones: https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp
+iPad Mini 2021 Starlight: https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp
+Samsung Galaxy Tab S8 Plus Grey: https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp
+Samsung Galaxy Tab White: https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp
+Amazon Echo Plus: https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp
