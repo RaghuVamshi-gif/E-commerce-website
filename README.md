@@ -1,4 +1,10 @@
-# E-Commerce Website - DBMS Project
+# E-Commerce Website | DBMS project and E-Store demo
+
+**[Live E-Store demo](https://e-store-tech.netlify.app/)** · [Portfolio demo source, screenshots and instructions](portfolio-demo/README.md)
+
+The public E-Store demo is browser-only and uses fictional records; the original MySQL/Express course project is described below.
+
+![E-Store desktop preview](portfolio-demo/docs/desktop.png)
 
 A complete e-commerce web application built with MySQL, Node.js/Express, and vanilla JavaScript.
 
@@ -217,3 +223,4 @@ DBMS-project/
 ## License
 
 This project is created for educational purposes as part of a DBMS course project.
+
