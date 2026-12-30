@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   verify-demo:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.58 supports this LTS image
     timeout-minutes: 10
     steps:
       - name: Check out code
