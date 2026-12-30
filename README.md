@@ -1,8 +1,10 @@
 # E-Commerce Website | DBMS project and E-Store demo
 
+[![E-Store Demo CI](https://github.com/RaghuVamshi-gif/E-commerce-website/actions/workflows/demo-ci.yml/badge.svg)](https://github.com/RaghuVamshi-gif/E-commerce-website/actions/workflows/demo-ci.yml)
+
 **[Live E-Store demo](https://e-store-tech.netlify.app/)** · [Portfolio demo source, screenshots and instructions](portfolio-demo/README.md)
 
-The public E-Store demo is browser-only and uses fictional records; the original MySQL/Express course project is described below.
+The public E-Store demo is browser-only and uses fictional records; the original MySQL/Express course project is described below. The E-Store CI badge verifies the static portfolio demo only (JavaScript syntax, assets and browser behavior), not the original database-backed server.
 
 ![E-Store desktop preview](portfolio-demo/docs/desktop.png)
 

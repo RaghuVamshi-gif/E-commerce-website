@@ -36,3 +36,18 @@ python -m http.server 8000
 
 Open http://localhost:8000/. Product image attribution: [credits](images/credits.txt).
 
+
+## Automated checks
+
+The [E-Store Demo CI workflow](https://github.com/RaghuVamshi-gif/E-commerce-website/actions/workflows/demo-ci.yml) checks JavaScript syntax and runs three Playwright smoke tests: catalog/assets and filters, wishlist/details/checkout with inventory and persistence, and responsive mobile navigation. Tests start an isolated localhost server, run offline from any production integration, and use only fictional data. The original Express/MySQL backend is not covered by these tests.
+
+To run the same checks locally with Node.js 24:
+
+```bash
+# From the portfolio-demo directory:
+node --check app.js
+cd tests
+npm ci
+npx playwright install chromium
+npm test
+```

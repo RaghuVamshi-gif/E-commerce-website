@@ -1,0 +1,11 @@
+{
+  "name": "estore-portfolio-demo-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test storefront.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.0"
+  }
+}

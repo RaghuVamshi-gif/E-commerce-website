@@ -23,3 +23,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 .cache/
+
+# Keep the independent portfolio demo test dependency lock.
+!portfolio-demo/tests/package-lock.json
